@@ -1,6 +1,6 @@
 ### Hansel Njago
 
-[aaether.me](https://aaether.me) · [aaether.xyz (working investigations)](https://aaether.xyz) · [X (@abs_jaded)](https://x.com/abs_jaded) · `jadedhansel@gmail.com`
+[aaether.me](https://aaether.me) · [X (@abs_jaded)](https://x.com/abs_jaded) · `jadedhansel@gmail.com`
 
 *A transformation can make noisy physical or biological measurements easier to model while silently discarding or distorting the structure a downstream decision depends on. The work below isolates what survives, what is lost, and which test or bound makes that difference visible.*
 
@@ -16,11 +16,6 @@
 | **Separating neural signal from drift and behavioral shortcuts** | Subject-calibrated covariance toolkit with pre-registered confound controls: controlled synthetic drift test (**0.712 → 0.490 AUC** after detrending), `54`-cell synthetic anchor-identifiability grid (`38` anchor-free, `12` one-anchor, `4` two-anchor), and separate ROAMM empirical probes (eye-tracking `0.794` vs. EEG `0.518–0.552` under distinct protocols). | [code](https://github.com/absjaded/aether) · [methods](https://github.com/absjaded/aether/blob/master/METHODS.md) |
 | **Testing whether continuous-to-symbolic translation preserves identity** | Separating learned field prediction from typed program execution exposes how representation parameterization shifts held-out execution from **64/136** to **136/136** on identical frozen vision features, alongside **81** exact role-pooling collisions and **324** round trips. | [code](https://github.com/absjaded/neural-edsl) · [methods](https://github.com/absjaded/neural-edsl/blob/main/METHODS.md) |
 | **Enforcing hard physical invariants over untrusted learned monitors** | Supervisory decision boundary guaranteeing hard physical limits override probabilistic warnings with auditable state traces across **18,000** replayed trajectories, **93** tests, and a **16-state Lean 4** formal override proof. | [code](https://github.com/absjaded/nispv2) · [methods](https://github.com/absjaded/nispv2/blob/main/METHODS.md) |
-
-#### Physical & Chemical Working Investigations ([aaether.xyz](https://aaether.xyz))
-
-- [001 — Precision Neuromodulation](https://aaether.xyz/001-precision-neuromodulation) *(Working note · v0.1)*
-- [Capability Accumulation: Floor-to-Ceiling Trajectories](https://aaether.xyz/capability-accumulation) *(Working framework · v0.1)*
 
 #### Software & Prototypes
 
