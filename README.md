@@ -1,6 +1,6 @@
 ### Hansel Njago
 
-[aaether.me](https://aaether.me) · [aaether.xyz (working investigations)](https://aaether.xyz) · [X (@abs_jaded)](https://x.com/abs_jaded) · [LinkedIn](https://www.linkedin.com/in/hansel-njago/) · `jadedhansel@gmail.com`
+[aaether.me](https://aaether.me) · [aaether.xyz (working investigations)](https://aaether.xyz) · [X (@abs_jaded)](https://x.com/abs_jaded) · `jadedhansel@gmail.com`
 
 *A transformation can make noisy physical or biological measurements easier to model while silently discarding or distorting the structure a downstream decision depends on. The work below isolates what survives, what is lost, and which test or bound makes that difference visible.*
 
